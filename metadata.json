@@ -1,0 +1,6 @@
+{
+  "name": "VST Motors - Tata Motors Commercial Vehicles",
+  "description": "Authorized Tata Motors commercial vehicles dealer showroom with special down payment offers on Ace Pro, Ace Gold+, Intra Gold Pickups, Yodha 4x2/4x4, and Electric EV range. Call or WhatsApp 8667442586.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
